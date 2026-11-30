@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-hero text-slate-700 antialiased;
+}
+
+.glass-card {
+  @apply rounded-2xl bg-white/70 backdrop-blur-md shadow-soft border border-white/60;
+}
+
+.page-container {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.theme-toggle {
+  @apply fixed z-[1100] grid h-10 w-10 place-items-center rounded-full border border-slate-300 bg-white text-brand-ocean shadow-md;
+  right: calc(0.75rem + env(safe-area-inset-right));
+  bottom: calc(0.75rem + env(safe-area-inset-bottom));
+}
+
+.theme-toggle:hover {
+  @apply bg-teal-50;
+}
+
+.theme-toggle:focus-visible {
+  @apply outline outline-2 outline-offset-4 outline-teal-500;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+[data-theme='dark'] body {
+  @apply bg-[#061121] bg-none text-slate-200;
+}
+
+[data-theme='dark'] :is(.glass-card, .theme-toggle) {
+  @apply border-slate-700 bg-[#0D2133] shadow-lg;
+}
+
+[data-theme='dark'] .theme-toggle,
+[data-theme='dark'] :is(.text-brand-ocean, .hover\:text-brand-ocean:hover) {
+  @apply text-cyan-300;
+}
+
+[data-theme='dark'] .text-brand-teal {
+  @apply text-teal-300;
+}
+
+[data-theme='dark'] :is(.bg-white, .bg-white\/60, .bg-white\/70, .bg-slate-100) {
+  @apply bg-[#102438];
+}
+
+[data-theme='dark'] :is(.text-slate-500, .text-slate-600, .text-slate-700) {
+  @apply text-slate-300;
+}
+
+[data-theme='dark'] .text-slate-900 {
+  @apply text-slate-100;
+}
+
+[data-theme='dark'] :is(.border-white\/40, .border-slate-100, .border-slate-200, .border-slate-300) {
+  @apply border-slate-700;
+}
+
+[data-theme='dark'] :is(.bg-teal-50, .bg-teal-50\/40, .hover\:bg-teal-50:hover, .hover\:bg-teal-100:hover, .theme-toggle:hover) {
+  @apply bg-teal-950;
+}
+
+[data-theme='dark'] :is(.border-teal-100, .border-teal-300, .border-brand-mint) {
+  @apply border-teal-800;
+}
+
+[data-theme='dark'] .bg-amber-50 {
+  @apply bg-amber-950;
+}
+
+[data-theme='dark'] :is(.text-amber-900, .text-amber-950) {
+  @apply text-amber-200;
+}
+
+[data-theme='dark'] :is(.bg-red-50, .bg-red-100, .hover\:bg-red-100:hover) {
+  @apply bg-red-950;
+}
+
+[data-theme='dark'] :is(.text-red-700, .text-red-900) {
+  @apply text-red-300;
+}
+
+[data-theme='dark'] :is(.leaflet-popup-content-wrapper, .leaflet-popup-tip, .leaflet-bar a) {
+  @apply border-slate-700 bg-[#102438] text-slate-100;
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "file": "north-india.png",
+    "bounds": [
+      76.69958481294738,
+      28.148733333335016,
+      77.80041814932086,
+      29.1204000000008
+    ],
+    "source": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/CEMS-GLOFAS/flood_hazard/RP100/ID184_N30_E70_RP100_depth_reclass.tif"
+  },
+  {
+    "file": "bihar.png",
+    "bounds": [
+      84.59958483492564,
+      25.148733333337745,
+      86.45041817337038,
+      26.650400000003046
+    ],
+    "source": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/CEMS-GLOFAS/flood_hazard/RP100/ID192_N30_E80_RP100_depth_reclass.tif"
+  },
+  {
+    "file": "assam.png",
+    "bounds": [
+      91.19958485331368,
+      25.7487333333372,
+      92.35041818982525,
+      26.700400000003
+    ],
+    "source": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/CEMS-GLOFAS/flood_hazard/RP100/ID200_N30_E90_RP100_depth_reclass.tif"
+  }
+]
